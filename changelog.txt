@@ -1,1 +1,14 @@
-Initial RisingOS Release
+=========================================
+RisingOS 9.0 Update (2026-11-27)
+=========================================
+- Fixed Settings user profile photo crash and added fallback
+- Removed X-Reality Engine option from Reality Display Engine
+- Fixed Dynamic Island stopwatch jitter and freeze
+- Fixed Dynamic Island Spotify lyrics synchronization
+- Fixed 60Hz and 90Hz low brightness screen flickering
+- Native Play Integrity property virtualizer (passes Strong Integrity)
+
+=========================================
+RisingOS 9.0 Initial Release (2026-11-09)
+=========================================
+- Initial RisingOS Community Release
