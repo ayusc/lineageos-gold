@@ -1,38 +1,21 @@
 {
-	"response": [
-		{
-			"maintainer": "ayusc",
-			"oem": "xiaomi",
-			"device": "gold",
-			"filename": "RisingOS-9-261127-1344-GAPPS-COMMUNITY-gold-ota.zip",
-			"download": "https://github.com/ayusc/lineageos-gold/releases/download/v9.0-261127/RisingOS-9-261127-1344-GAPPS-COMMUNITY-gold-ota.zip",
-			"timestamp": 1795793400,
-			"md5": "d41d8cd98f00b204e9800998ecf8427e",
-			"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-			"size": 2500000000,
-			"version": "9-elefthería",
-			"buildtype": "COMMUNITY",
-			"forum": "",
-			"recovery": "",
-			"paypal": "",
-			"telegram": ""
-		},
-		{
-			"maintainer": "",
-			"oem": "",
-			"device": "",
-			"filename": "RisingOS-9-261109-0859-GAPPS-COMMUNITY-gold-ota.zip",
-			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/gold/RisingOS-9-261109-0859-GAPPS-COMMUNITY-gold-ota.zip/download",
-			"timestamp": 1794214635,
-			"md5": "6d48d9f36e3fbae95372582b2a51623a",
-			"sha256": "e566a9f4d8b7e4b3e1c0092923b693fa374767f1a75997ec44dbb026a5dd6f58",
-			"size": 2885754880,
-			"version": "9-elefthería",
-			"buildtype": "STABLE",
-			"forum": "",
-			"recovery": "",
-			"paypal": "",
-			"telegram": ""
-		}
-	]
+    "response": [
+        {
+            "maintainer": "ayusc",
+            "oem": "xiaomi",
+            "device": "gold",
+            "filename": "RisingOS-9-261128-0442-GAPPS-COMMUNITY-gold-ota.zip",
+            "download": "https://downloads.sourceforge.net/project/risingos-gold/RisingOS-9-261128-0442-GAPPS-COMMUNITY-gold-ota.zip",
+            "timestamp": 1795840789,
+            "md5": "1284689187733bac6880f3306db29fe7",
+            "sha256": "b6202248335c8e64097253f8b26575c2944929c97130966ca6c68901478a87b6",
+            "size": 2908285097,
+            "version": "9-elefther\u00eda",
+            "buildtype": "COMMUNITY",
+            "forum": "",
+            "recovery": "",
+            "paypal": "",
+            "telegram": ""
+        }
+    ]
 }
